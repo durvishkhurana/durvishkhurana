@@ -18,7 +18,7 @@ I also write papers — two as first author, one in IEEE and one in Wiley. And I
 
 ## Projects
 
-### [IdleFL — Federated Learning over idle hardware](https://github.com/durvishkhurana/IdleFL)
+### [IdleFL — Federated Learning over idle hardware]([https://idle-fl-frontend.vercel.app/])
 
 Most FL research assumes clean, uniform devices. IdleFL doesn't. It coordinates model training (CNN, logistic, linear) across whatever hardware is available — CUDA, MPS, or plain CPU — scoring devices by their actual compute headroom and routing work accordingly. FedAvg aggregation, fault tolerance via heartbeat.
 
@@ -28,7 +28,7 @@ Most FL research assumes clean, uniform devices. IdleFL doesn't. It coordinates 
 
 ---
 
-### [SafeSpace — stress detection that actually runs](https://github.com/durvishkhurana/SafeSpace)
+### [SafeSpace — stress detection that actually runs]([https://safespaceai.vercel.app])
 
 Not a notebook. A deployed system on GCP — FastAPI backend, React frontend, Docker, and an ESP32 on your wrist. Fuses physiological signals, voice, and self-report into a multimodal ensemble hitting 94% AUC, with sub-250ms inference. SHAP and LIME explanations surface directly in the UI so the model doesn't just predict — it explains.
 
@@ -38,10 +38,10 @@ Not a notebook. A deployed system on GCP — FastAPI backend, React frontend, Do
 
 ## Papers
 
-**[IdleFL: A Hybrid P2P Distributed Computing Platform for Privacy-Preserving ML using Idle Resource Harvesting]((https://doi.org/10.1109/IATMSI68868.2026.11466125))**
+**[IdleFL: A Hybrid P2P Distributed Computing Platform for Privacy-Preserving ML using Idle Resource Harvesting]([https://doi.org/10.1109/IATMSI68868.2026.11466125])**
 First author · IEEE IATMSI 2026
 
-**[Explainable AI in Cancer Care: A Domain-Wise Review]((https://doi.org/10.1111/exsy.70238))**
+**[Explainable AI in Cancer Care: A Domain-Wise Review]([https://doi.org/10.1111/exsy.70238])**
 First author · Expert Systems, Wiley · March 2026 · 170+ papers synthesized
 
 ---
